@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Artesanía Handmade</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER / HERO -->
+<header class="hero d-flex align-items-center text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Artesanías Lola</h1>
+       <!-- <p class="lead">Pulseras, collares, llaveros y más</p>-->
+        <a href="#productos" class="btn btn-dark btn-lg mt-3">Ver Colección</a>
+    </div>
+</header>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Nuestra Colección</h2>
+        <div class="row g-4">
+
+            <!-- Producto 1 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card producto-card h-100">
+                    <img src="images/pulsera1.jpg" class="card-img-top producto-img" alt="Pulsera de cuero">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-semibold">Pulsera de cuero</h5>
+                        <p class="card-text text-muted">Artesanal, hecha a mano con cuero natural.</p>
+                        <p class="precio">18 €</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card producto-card h-100">
+                    <img src="images/pulsera2.jpg" class="card-img-top producto-img" alt="Collar artesanal">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-semibold">Collar artesanal</h5>
+                        <p class="card-text text-muted">Diseño único con materiales naturales.</p>
+                        <p class="precio">22 €</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card producto-card h-100">
+                    <img src="images/pulsera3.jpg" class="card-img-top producto-img" alt="Llaveros de madera">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-semibold">Llaveros de madera</h5>
+                        <p class="card-text text-muted">Hechos a mano con detalles únicos.</p>
+                        <p class="precio">12 €</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <div class="card producto-card h-100">
+                    <img src="images/pulsera4.jpg" class="card-img-top producto-img" alt="Llaveros de madera">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-semibold">Pulsera de Paracord</h5>
+                        <p class="card-text text-muted">Pulsera para deporte al aire libre.</p>
+                        <p class="precio">8 €</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="sobre" class="py-5">
+    <div class="container text-center">
+        <h2 class="mb-4 fw-bold">Sobre Nosotros</h2>
+        <p class="lead text-muted mx-auto" style="max-width: 700px;">
+            Todos nuestros productos son hechos a mano con materiales de calidad y mucho cariño.
+            Cada pieza es única y pensada para acompañarte en tu día a día o regalar con amor.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4 fw-bold">Contacto</h2>
+        <p class="text-center text-muted mb-5">
+            ¿Te interesa algún producto o quieres algo personalizado? Contáctanos.
+        </p>
+        <div class="row justify-content-center g-3">
+
+            <div class="col-12 col-md-4">
+                <div class="card shadow-sm h-100 contacto-card text-center p-3">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">📧 Email</h5>
+                        <a href="mailto:correo@email.com" class="btn btn-outline-dark w-100">correo@email.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card shadow-sm h-100 contacto-card text-center p-3">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">📱 Teléfono</h5>
+                        <a href="tel:+34123456789" class="btn btn-outline-dark w-100">+34 xxx xx xx xx</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card shadow-sm h-100 contacto-card text-center p-3">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">💬 WhatsApp</h5>
+                        <a href="https://wa.me/34123456789" target="_blank" class="btn btn-dark w-100">Enviar mensaje</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+    © 2026 Artesanía Handmade
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
